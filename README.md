@@ -12,7 +12,8 @@
   <img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" />
 </p>
 
-**배포** <!-- 배포 URL -->
+**배포**
+[배포 URL](https://www.groupeat.co.kr/login)
 
 <br>
 
@@ -49,13 +50,11 @@
 
 ## 스크린샷
 
-<!--
   <p>
     <img width="240" alt="고객 홈 페이지" src="https://github.com/user-attachments/assets/0b7c22f3-d102-42a0-8b57-7a7853209ac2" />
     <img width="240" alt="가게 상세 페이지" src="https://github.com/user-attachments/assets/b4865163-ca94-44f1-8f13-a08e31356c69" />
     <img width="240" alt="사장님 홈 페이지" src="https://github.com/user-attachments/assets/289c1b24-2294-49e4-8722-22c04356e59d" />
   </p>
--->
 
 <br>
 
