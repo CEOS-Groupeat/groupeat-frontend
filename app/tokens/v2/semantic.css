@@ -1,0 +1,112 @@
+/* Groupeat v2 semantic colors */
+[data-groupeat-theme='light'],
+[data-groupeat-theme='dark'] {
+  /* Brand */
+  --v2-brand-strong: var(--v2-atomic-orange-60);
+  --v2-brand-background: var(--v2-atomic-orange-10);
+  --v2-brand-default: var(--v2-atomic-orange-50);
+  --v2-brand-alpha: var(--v2-atomic-orange-alpha-10);
+
+  /* Text */
+  --v2-text-default: var(--v2-atomic-gray-90);
+  --v2-text-strong: var(--v2-atomic-gray-100);
+  --v2-text-placeholder: var(--v2-atomic-gray-50);
+  --v2-text-subtle: var(--v2-atomic-gray-70);
+  --v2-text-subtlest: var(--v2-atomic-gray-60);
+  --v2-text-static: var(--v2-atomic-gray-5);
+  --v2-text-disabled: var(--v2-atomic-gray-40);
+
+  /* Fill */
+  --v2-fill-default: var(--v2-atomic-gray-0);
+  --v2-fill-subtle: var(--v2-atomic-gray-5);
+  --v2-fill-subtlest: var(--v2-atomic-gray-10);
+  --v2-fill-disabled: var(--v2-atomic-gray-20);
+  --v2-fill-dim: var(--v2-atomic-black-alpha-60);
+  --v2-fill-toast: var(--v2-atomic-black-alpha-60);
+  --v2-fill-hover: var(--v2-atomic-gray-alpha-5);
+  --v2-fill-elevated: var(--v2-atomic-gray-0);
+  --v2-fill-default-fade: rgb(255 255 255 / 0%);
+
+  /* Border */
+  --v2-border-default: var(--v2-atomic-gray-20);
+  --v2-border-strong: var(--v2-atomic-gray-30);
+  --v2-border-subtle: var(--v2-atomic-black-alpha-5);
+  --v2-border-divider: var(--v2-atomic-gray-alpha-10);
+  --v2-border-input: var(--v2-atomic-gray-50);
+
+  /* Icon */
+  --v2-icon-default: var(--v2-atomic-gray-85);
+  --v2-icon-subtle: var(--v2-atomic-gray-50);
+  --v2-icon-disabled: var(--v2-atomic-gray-30);
+  --v2-icon-inverse: var(--v2-static-white);
+  --v2-icon-subtlest: var(--v2-atomic-gray-40);
+  --v2-icon-brand: var(--v2-atomic-orange-50);
+  --v2-icon-star: var(--v2-atomic-yellow-30);
+
+  /* Status */
+  --v2-status-danger: var(--v2-atomic-red-50);
+  --v2-status-danger-bg: var(--v2-atomic-red-10);
+  --v2-status-danger-text: var(--v2-atomic-red-60);
+  --v2-status-success: var(--v2-atomic-green-40);
+  --v2-status-success-bg: var(--v2-atomic-green-10);
+  --v2-status-success-text: var(--v2-atomic-green-60);
+  --v2-status-info: var(--v2-atomic-blue-50);
+  --v2-status-info-bg: var(--v2-atomic-blue-10);
+  --v2-status-info-text: var(--v2-atomic-blue-60);
+  --v2-status-warning: var(--v2-atomic-yellow-30);
+  --v2-status-warning-bg: var(--v2-atomic-yellow-10);
+  --v2-status-warning-text: var(--v2-atomic-yellow-60);
+
+  /* Static */
+  --v2-static-white: var(--v2-atomic-gray-0);
+  --v2-static-black: var(--v2-atomic-gray-100);
+}
+
+[data-groupeat-theme='dark'] {
+  /* Brand */
+  --v2-brand-strong: var(--v2-atomic-orange-40);
+  --v2-brand-background: var(--v2-atomic-orange-90);
+  --v2-brand-alpha: var(--v2-atomic-orange-alpha-20);
+
+  /* Text */
+  --v2-text-default: var(--v2-atomic-gray-5);
+  --v2-text-strong: var(--v2-atomic-gray-0);
+  --v2-text-subtle: var(--v2-atomic-gray-30);
+  --v2-text-subtlest: var(--v2-atomic-gray-40);
+  --v2-text-disabled: var(--v2-atomic-gray-60);
+
+  /* Fill */
+  --v2-fill-default: var(--v2-atomic-gray-95);
+  --v2-fill-subtle: var(--v2-atomic-gray-90);
+  --v2-fill-subtlest: var(--v2-atomic-gray-85);
+  --v2-fill-disabled: var(--v2-atomic-gray-80);
+  --v2-fill-toast: var(--v2-atomic-white-alpha-10);
+  --v2-fill-hover: var(--v2-atomic-gray-alpha-10);
+  --v2-fill-elevated: var(--v2-atomic-gray-80);
+  --v2-fill-default-fade: rgb(28 30 34 / 0%);
+
+  /* Border */
+  --v2-border-default: var(--v2-atomic-gray-70);
+  --v2-border-strong: var(--v2-atomic-gray-60);
+  --v2-border-subtle: var(--v2-atomic-white-alpha-5);
+  --v2-border-divider: var(--v2-atomic-gray-alpha-20);
+
+  /* Icon */
+  --v2-icon-default: var(--v2-atomic-gray-40);
+  --v2-icon-subtle: var(--v2-atomic-gray-30);
+  --v2-icon-disabled: var(--v2-atomic-gray-60);
+  --v2-icon-inverse: var(--v2-static-black);
+  --v2-icon-subtlest: var(--v2-atomic-gray-60);
+  --v2-icon-star: var(--v2-atomic-yellow-40);
+
+  /* Status */
+  --v2-status-danger-bg: var(--v2-atomic-red-80);
+  --v2-status-danger-text: var(--v2-atomic-gray-0);
+  --v2-status-success: var(--v2-atomic-green-50);
+  --v2-status-success-bg: var(--v2-atomic-green-80);
+  --v2-status-success-text: var(--v2-atomic-green-40);
+  --v2-status-info-bg: var(--v2-atomic-blue-80);
+  --v2-status-info-text: var(--v2-atomic-blue-40);
+  --v2-status-warning-bg: var(--v2-atomic-yellow-80);
+  --v2-status-warning-text: var(--v2-atomic-yellow-40);
+}
