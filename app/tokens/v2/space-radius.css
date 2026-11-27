@@ -31,3 +31,8 @@
   --spacing-v2-screen-x: var(--spacing-v2-16);
   --spacing-v2-section-gap: var(--spacing-v2-40);
 }
+
+/* Stroke */
+@utility border-v2-stroke-default {
+  border-width: 1px;
+}
