@@ -1,22 +1,21 @@
 import Image from 'next/image';
 
-const wordmarkSources = {
-  brand: '/logos/v2/wordmark-brand.svg',
-  black: '/logos/v2/wordmark-black.svg',
-  white: '/logos/v2/wordmark-white.svg',
+const logoSizes = {
+  wordmark: { width: 96, height: 24 },
+  symbol: { width: 32, height: 32 },
 } as const;
 
 type LogoProps = {
-  type?: keyof typeof wordmarkSources;
+  variant?: keyof typeof logoSizes;
+  type?: 'brand' | 'black' | 'white';
 };
 
-export function Logo({ type = 'brand' }: LogoProps) {
+export function Logo({ variant = 'wordmark', type = 'brand' }: LogoProps) {
   return (
     <Image
-      src={wordmarkSources[type]}
+      src={`/logos/v2/${variant}-${type}.svg`}
       alt="Groupeat"
-      width={96}
-      height={24}
+      {...logoSizes[variant]}
       unoptimized
     />
   );
