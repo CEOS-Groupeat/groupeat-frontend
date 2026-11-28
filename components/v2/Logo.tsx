@@ -3,6 +3,7 @@ import Image from 'next/image';
 const logoSizes = {
   wordmark: { width: 96, height: 24 },
   symbol: { width: 32, height: 32 },
+  lockup: { width: 133, height: 32 },
 } as const;
 
 type LogoProps = {
