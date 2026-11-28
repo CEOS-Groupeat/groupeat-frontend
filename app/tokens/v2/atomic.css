@@ -1,0 +1,282 @@
+/* Groupeat v2 atomic color tokens */
+[data-groupeat-theme='light'],
+[data-groupeat-theme='dark'] {
+  /* Orange */
+  --v2-atomic-orange-10: #fff1ed;
+  --v2-atomic-orange-20: #ffd8cd;
+  --v2-atomic-orange-30: #ffb49f;
+  --v2-atomic-orange-40: #ff8767;
+  --v2-atomic-orange-50: #f45c33;
+  --v2-atomic-orange-60: #cd3503;
+  --v2-atomic-orange-70: #9b2300;
+  --v2-atomic-orange-80: #701500;
+  --v2-atomic-orange-90: #4d0a00;
+
+  /* Gray */
+  --v2-atomic-gray-0: #ffffff;
+  --v2-atomic-gray-5: #f8f9fb;
+  --v2-atomic-gray-10: #f3f4f6;
+  --v2-atomic-gray-20: #dee1e6;
+  --v2-atomic-gray-30: #c3c7ce;
+  --v2-atomic-gray-40: #a5a9b0;
+  --v2-atomic-gray-50: #868b94;
+  --v2-atomic-gray-60: #6a6e75;
+  --v2-atomic-gray-70: #4d5158;
+  --v2-atomic-gray-80: #353940;
+  --v2-atomic-gray-85: #2b2f35;
+  --v2-atomic-gray-90: #22252a;
+  --v2-atomic-gray-95: #1c1e22;
+  --v2-atomic-gray-100: #000000;
+
+  /* Red */
+  --v2-atomic-red-10: #fff0f0;
+  --v2-atomic-red-20: #fed8d7;
+  --v2-atomic-red-30: #fdb4b2;
+  --v2-atomic-red-40: #fc8687;
+  --v2-atomic-red-50: #fb4753;
+  --v2-atomic-red-60: #d81735;
+  --v2-atomic-red-70: #a20e25;
+  --v2-atomic-red-80: #750718;
+  --v2-atomic-red-90: #4f030d;
+
+  /* Yellow */
+  --v2-atomic-yellow-10: #fff4cb;
+  --v2-atomic-yellow-20: #fedf73;
+  --v2-atomic-yellow-30: #ffc62b;
+  --v2-atomic-yellow-40: #d5a01c;
+  --v2-atomic-yellow-50: #b68115;
+  --v2-atomic-yellow-60: #95640e;
+  --v2-atomic-yellow-70: #714808;
+  --v2-atomic-yellow-80: #523104;
+  --v2-atomic-yellow-90: #371e02;
+
+  /* Green */
+  --v2-atomic-green-10: #d5fedc;
+  --v2-atomic-green-20: #5cfe8d;
+  --v2-atomic-green-30: #26e369;
+  --v2-atomic-green-40: #1fc253;
+  --v2-atomic-green-50: #179f43;
+  --v2-atomic-green-60: #107f34;
+  --v2-atomic-green-70: #095d27;
+  --v2-atomic-green-80: #05421c;
+  --v2-atomic-green-90: #022b10;
+
+  /* Blue */
+  --v2-atomic-blue-10: #eff4ff;
+  --v2-atomic-blue-20: #d2e1ff;
+  --v2-atomic-blue-30: #abc7ff;
+  --v2-atomic-blue-40: #7ba8ff;
+  --v2-atomic-blue-50: #4886ff;
+  --v2-atomic-blue-60: #0161fc;
+  --v2-atomic-blue-70: #0048b9;
+  --v2-atomic-blue-80: #003383;
+  --v2-atomic-blue-90: #002158;
+
+  /* Orange Alpha · Orange/50 */
+  --v2-atomic-orange-alpha-5: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 5%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-10: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 10%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-20: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 20%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-30: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 30%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-40: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 40%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-50: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 50%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-60: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 60%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-70: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 70%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-80: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 80%,
+    transparent
+  );
+  --v2-atomic-orange-alpha-90: color-mix(
+    in srgb,
+    var(--v2-atomic-orange-50) 90%,
+    transparent
+  );
+
+  /* Gray Alpha · Gray/50 */
+  --v2-atomic-gray-alpha-5: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 5%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-10: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 10%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-20: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 20%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-30: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 30%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-40: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 40%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-50: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 50%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-60: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 60%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-70: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 70%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-80: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 80%,
+    transparent
+  );
+  --v2-atomic-gray-alpha-90: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-50) 90%,
+    transparent
+  );
+
+  /* Black Alpha · Gray/90 */
+  --v2-atomic-black-alpha-5: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 5%,
+    transparent
+  );
+  --v2-atomic-black-alpha-10: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 10%,
+    transparent
+  );
+  --v2-atomic-black-alpha-20: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 20%,
+    transparent
+  );
+  --v2-atomic-black-alpha-30: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 30%,
+    transparent
+  );
+  --v2-atomic-black-alpha-40: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 40%,
+    transparent
+  );
+  --v2-atomic-black-alpha-50: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 50%,
+    transparent
+  );
+  --v2-atomic-black-alpha-60: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 60%,
+    transparent
+  );
+  --v2-atomic-black-alpha-70: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 70%,
+    transparent
+  );
+  --v2-atomic-black-alpha-80: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 80%,
+    transparent
+  );
+  --v2-atomic-black-alpha-90: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-90) 90%,
+    transparent
+  );
+
+  /* White Alpha · Gray/0 */
+  --v2-atomic-white-alpha-5: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 5%,
+    transparent
+  );
+  --v2-atomic-white-alpha-10: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 10%,
+    transparent
+  );
+  --v2-atomic-white-alpha-20: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 20%,
+    transparent
+  );
+  --v2-atomic-white-alpha-30: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 30%,
+    transparent
+  );
+  --v2-atomic-white-alpha-40: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 40%,
+    transparent
+  );
+  --v2-atomic-white-alpha-50: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 50%,
+    transparent
+  );
+  --v2-atomic-white-alpha-60: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 60%,
+    transparent
+  );
+  --v2-atomic-white-alpha-70: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 70%,
+    transparent
+  );
+  --v2-atomic-white-alpha-80: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 80%,
+    transparent
+  );
+  --v2-atomic-white-alpha-90: color-mix(
+    in srgb,
+    var(--v2-atomic-gray-0) 90%,
+    transparent
+  );
+}

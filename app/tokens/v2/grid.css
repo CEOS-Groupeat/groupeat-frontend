@@ -1,0 +1,7 @@
+/* Groupeat v2 mobile grid */
+@utility grid-v2-mobile {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding-inline: var(--spacing-v2-16);
+  column-gap: var(--spacing-v2-12);
+}
