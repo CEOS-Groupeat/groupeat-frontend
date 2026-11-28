@@ -1,0 +1,38 @@
+/* Groupeat v2 spacing and radius tokens */
+@theme {
+  /* Space */
+  --spacing-v2-0: 0px;
+  --spacing-v2-2: 2px;
+  --spacing-v2-4: 4px;
+  --spacing-v2-6: 6px;
+  --spacing-v2-8: 8px;
+  --spacing-v2-12: 12px;
+  --spacing-v2-16: 16px;
+  --spacing-v2-20: 20px;
+  --spacing-v2-24: 24px;
+  --spacing-v2-32: 32px;
+  --spacing-v2-40: 40px;
+  --spacing-v2-44: 44px;
+  --spacing-v2-48: 48px;
+  --spacing-v2-64: 64px;
+
+  /* Radius */
+  --radius-v2-4: 4px;
+  --radius-v2-8: 8px;
+  --radius-v2-12: 12px;
+  --radius-v2-16: 16px;
+  --radius-v2-24: 24px;
+  --radius-v2-32: 32px;
+  --radius-v2-full: 999px;
+}
+
+@theme inline {
+  /* Layout */
+  --spacing-v2-screen-x: var(--spacing-v2-16);
+  --spacing-v2-section-gap: var(--spacing-v2-40);
+}
+
+/* Stroke */
+@utility border-v2-stroke-default {
+  border-width: 1px;
+}

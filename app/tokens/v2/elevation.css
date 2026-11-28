@@ -1,0 +1,17 @@
+/* Groupeat v2 elevation tokens */
+@theme {
+  /* Shadows */
+  --shadow-v2-card: 6px 6px 54px rgb(0 0 0 / 5%);
+  --shadow-v2-dropdown: 0 0 16px rgb(0 0 0 / 5%), 4px 4px 32px rgb(0 0 0 / 2%);
+  --shadow-v2-floating: 0 0 13px rgb(0 0 0 / 20%);
+  --shadow-v2-navigation: 0 -3px 12px rgb(0 0 0 / 3%);
+  --shadow-v2-bottom-sheet: 0 -8px 10px rgb(0 0 0 / 8%);
+  --shadow-v2-modal:
+    0 10px 15px -5px rgb(23 23 23 / 10%), 0 24px 38px -10px rgb(23 23 23 / 12%);
+  --shadow-v2-brand: 0 0 8px rgb(244 92 51 / 10%), 6px 6px 54px rgb(0 0 0 / 5%);
+
+  /* Background blur */
+  --blur-v2-light: 5px;
+  --blur-v2-medium: 10px;
+  --blur-v2-strong: 32px;
+}
